@@ -1,2 +1,5 @@
 pytest
 selenium
+sqlalchemy
+psycopg2-binary
+psycopg[binary]
